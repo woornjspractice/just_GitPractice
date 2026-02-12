@@ -1,1 +1,1 @@
-print("just git practice!")
+print('just git practice')
